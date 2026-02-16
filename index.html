@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, Wadha ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="https://docs.google.com/uc?export=download&id=1IAvGGQ36rOIzZAZd1t13BcFa3CEHiSKT" type="audio/mpeg">
+    </audio>
+
+    <div id="hearts-container"></div>
+
+    <div id="login-screen" class="container">
+        <div class="card">
+            <h1 class="heart-icon">🔐</h1>
+            <h2>Welcome to Our World</h2>
+            <p>Enter the secret password to unlock...</p>
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="unlockLove()">Unlock ❤️</button>
+            <p id="error-msg" style="color: #ff4b2b; display: none; margin-top:10px;">Oops! Try again honey.</p>
+        </div>
+    </div>
+
+    <div id="secret-content" class="container" style="display: none;">
+        <div class="card content-card">
+            <h2 class="love-title">Only You, Wadha ❤️</h2>
+            
+            <div class="photo-gallery">
+                <img src="https://drive.google.com/thumbnail?id=15jy8py7LmkFc0p5guBr8fehatPiSDyhL&sz=w1000" class="love-img" alt="Memory 1">
+                <img src="https://drive.google.com/thumbnail?id=15AFrnlxG2tc8zzz88mrVnwioottkEVpe&sz=w1000" class="love-img" alt="Memory 2">
+                <img src="https://drive.google.com/thumbnail?id=1bVGS3qjnmk61-Je1UqNiBupA9NcCyl3Q&sz=w1000" class="love-img" alt="Memory 3">
+            </div>
+
+            <div class="personal-message">
+                <p><strong>My love,</strong></p>
+                <p>I remember the first time I saw you… I felt time stand still for a moment, and everything around me became meaningless except for you. Since that day, every memory we share has become a part of me, and every smile from you illuminates me in a way no one else ever could.</p>
+                <p>I remember our laughter at the simplest things, the long conversations that made the night seem shorter, and the moments when I felt we understood each other without words. Every moment with you has taught me the meaning of true love, patience, giving, and gratitude for having someone like you in my life.</p>
+                <p>I want you to know that my heart belongs entirely to you, and that my love for you knows no bounds. I promise to be your refuge when you are weak, your companion when you are happy, and to share all your dreams, even if they are far away, because you deserve for everything beautiful in your life to be yours alone.</p>
+                <p>I love you more than I can describe. I love you in every detail, in every moment we share, in everything we are together. And with each passing day, my certainty grows that I am lucky to have you, and only you, in my life.</p>
+            </div>
+            
+            <p class="footer-text">Always and forever ❤️</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+.container { width: 95%; max-width: 450px; z-index: 10; text-align: center; padding: 20px 0; }
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.love-img { 
+    width: 100%; 
+    border-radius: 15px; 
+    margin-bottom: 15px; 
+    border: 2px solid white; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.personal-message {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 20px;
+    border-radius: 20px;
+    font-style: italic;
+    margin-top: 15px;
+    line-height: 1.7;
+    text-align: left;
+    font-size: 0.95rem;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.heart-falling {
+    position: fixed; 
+    top: -10%; 
+    color: #ff416c; 
+    font-size: 20px;
+    user-select: none; 
+    z-index: 1; 
+    animation: fall linear forwards;
+}
+
+@keyframes fall { 
+    to { transform: translateY(110vh) rotate(360deg); } 
+}
+
+input { 
+    width: 80%; 
+    padding: 12px; 
+    margin: 15px 0; 
+    border-radius: 10px; 
+    border: none; 
+    text-align: center; 
+}
+
+button { 
+    background: linear-gradient(to right, #ff416c, #ff4b2b); 
+    color: white; 
+    border: none; 
+    padding: 12px 30px; 
+    border-radius: 10px; 
+    cursor: pointer; 
+    width: 85%; 
+    font-weight: bold; 
+}
